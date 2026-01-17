@@ -77,6 +77,7 @@
       "nox"
       "openssl@3"
       "pinentry"
+      "pinentry-mac"
       "pkgconf"
       "ruff"
       "telnet"
