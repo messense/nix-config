@@ -32,6 +32,9 @@
       export HOMEBREW_BAT=1
       export BAT_THEME="Sublime Snazzy"
     '';
+    profileExtra = ''
+      [[ -f ~/.zprofile.local ]] && source ~/.zprofile.local
+    '';
   };
 
   programs._1password-shell-plugins = {
